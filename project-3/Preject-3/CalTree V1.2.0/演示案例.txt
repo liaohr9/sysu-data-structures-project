@@ -1,0 +1,36 @@
+用户友好，help-about
+
+
+
++*xy^x6
+((x*y)+(x^6))
+求导 x
+merge
+
+undo
+
+assign x = 1
+merge
+
+undo
+
+showTree
+
+
+C
+
+
++**xzy+6*z^x7
+
+(((x*z)*y)+(6+(z*(x^7))))
+
+diff x
+
+merge
+
+((z*y)+(z*(7*(x^6))))
+
+prefix
+
+infix
+
